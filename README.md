@@ -176,7 +176,7 @@ It demonstrates how complex content generation tasks can be divided into smaller
 
 ## 👨‍💻 Author
 
-**Abhinav Raj Srivastava**
+**Abhinav Raj **
 
 AI/ML Enthusiast | Exploring Generative AI, LangChain & LangGraph
 
